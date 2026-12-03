@@ -5,5 +5,4 @@ int main(void) {
     printf("This is a test program.\n");
     
     // Kommentar
-    return 0;
 }
